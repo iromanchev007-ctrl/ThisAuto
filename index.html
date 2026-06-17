@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111111" />
+
+  <title>Это-Авто — Автосервис в Саранске (Ялга) | Онлайн-запись на ремонт</title>
+  <meta name="description" content="Это-Авто — автосервис в Саранске (р.п. Ялга). Ремонт и обслуживание автомобилей всех марок с гарантией. Запишитесь онлайн: укажите марку, модель и проблему — заявка сразу придёт менеджеру." />
+  <meta name="keywords" content="автосервис Саранск, ремонт авто Ялга, замена масла, шиномонтаж, ремонт подвески, Это-Авто, онлайн запись автосервис" />
+  <meta name="author" content="Это-Авто" />
+  <link rel="canonical" href="https://eto-avto.example/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Это-Авто — Автосервис в Саранске | Онлайн-запись" />
+  <meta property="og:description" content="Ремонт и обслуживание автомобилей всех марок с гарантией. Онлайн-запись: марка, модель и симптомы — заявка сразу у менеджера." />
+  <meta property="og:locale" content="ru_RU" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- SEO: структурированные данные об организации -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Это-Авто",
+    "description": "Ремонт и обслуживание автомобилей всех марок с гарантией.",
+    "telephone": "+79648530878",
+    "openingHours": "Mo-Su 09:00-20:00",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Пионерская, 10В",
+      "addressLocality": "Саранск, р.п. Ялга",
+      "addressCountry": "RU"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 54.124563,
+      "longitude": 45.121164
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ШАПКА -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo" aria-label="Это-Авто — на главную">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11l1.5.7a2 2 0 0 1 1.1 1.8V17a1 1 0 0 1-1 1h-1v1a1 1 0 0 1-2 0v-1H6.4v1a1 1 0 0 1-2 0v-1h-1a1 1 0 0 1-1-1v-3.5a2 2 0 0 1 1.1-1.8L5 11zm2.2-.5h9.6l-1-3a.5.5 0 0 0-.47-.5H8.67a.5.5 0 0 0-.47.5l-1 3zM6.5 15a1.2 1.2 0 1 0 0-2.4 1.2 1.2 0 0 0 0 2.4zm11 0a1.2 1.2 0 1 0 0-2.4 1.2 1.2 0 0 0 0 2.4z"/></svg>
+        </span>
+        <span class="logo__text">Это<span class="logo__accent">-Авто</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#about" class="nav__link">О нас</a>
+        <a href="#advantages" class="nav__link">Преимущества</a>
+        <a href="#services" class="nav__link">Услуги и цены</a>
+        <a href="#booking" class="nav__link">Запись</a>
+        <a href="#contacts" class="nav__link">Контакты</a>
+      </nav>
+
+      <a href="tel:+79648530878" class="header__phone">+7 (964) 853-08-78</a>
+
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <svg class="hero__car" viewBox="0 0 900 360" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Спортивный автомобиль">
+          <defs>
+            <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffd400"/>
+              <stop offset="1" stop-color="#e6a700"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="450" cy="320" rx="400" ry="26" fill="#000" opacity="0.45"/>
+          <path d="M70 250 C90 200 150 180 230 175 C280 130 360 110 470 112 C600 114 680 150 740 185 C800 192 840 210 855 245 C860 262 850 272 832 272 L96 272 C76 272 64 264 70 250 Z" fill="url(#body)"/>
+          <path d="M300 150 C350 128 420 122 480 124 C560 127 615 150 660 180 L300 180 Z" fill="#111" opacity="0.85"/>
+          <path d="M312 158 L470 132 L470 176 L312 176 Z" fill="#2a2a2a"/>
+          <path d="M486 132 L560 138 L640 176 L486 176 Z" fill="#2a2a2a"/>
+          <rect x="86" y="232" width="760" height="14" rx="7" fill="#0c0c0c" opacity="0.25"/>
+          <circle cx="250" cy="272" r="56" fill="#111"/>
+          <circle cx="250" cy="272" r="30" fill="#333"/>
+          <circle cx="250" cy="272" r="10" fill="#ffd400"/>
+          <circle cx="660" cy="272" r="56" fill="#111"/>
+          <circle cx="660" cy="272" r="30" fill="#333"/>
+          <circle cx="660" cy="272" r="10" fill="#ffd400"/>
+          <path d="M820 205 L852 212 C858 214 858 226 850 227 L820 227 Z" fill="#fff" opacity="0.9"/>
+        </svg>
+      </div>
+
+      <div class="container hero__content">
+        <span class="hero__badge">Автосервис в Саранске · р.п. Ялга</span>
+        <h1 class="hero__title">Это<span class="accent">-Авто</span></h1>
+        <p class="hero__subtitle">
+          Ремонт и обслуживание автомобилей всех марок с&nbsp;гарантией.
+          Запишитесь онлайн&nbsp;— просто укажите марку, модель и&nbsp;что беспокоит,
+          а&nbsp;заявка сразу придёт нашему менеджеру.
+        </p>
+        <div class="hero__actions">
+          <a href="#booking" class="btn btn--primary">Записаться онлайн</a>
+          <a href="tel:+79648530878" class="btn btn--outline">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.9 15.9 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.2 2.2z"/></svg>
+            Позвонить
+          </a>
+        </div>
+        <ul class="hero__facts">
+          <li><strong>Ежедневно</strong> 09:00–20:00</li>
+          <li><strong>Гарантия</strong> на все виды работ</li>
+          <li><strong>Запчасти</strong> со склада от 1 часа</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- О КОМПАНИИ -->
+    <section class="section about reveal" id="about">
+      <div class="container about__grid">
+        <div class="about__text">
+          <span class="section__tag">О компании</span>
+          <h2 class="section__title">Автомастерская «Это-Авто»</h2>
+          <p>
+            Профессиональное обслуживание и ремонт автомобилей с&nbsp;индивидуальным
+            подходом к&nbsp;каждому клиенту. Мы&nbsp;любим свою работу и&nbsp;ценим
+            каждого, кто к&nbsp;нам обращается.
+          </p>
+          <p>
+            Комфорт и&nbsp;спокойствие клиентов&nbsp;— на&nbsp;первом месте. На&nbsp;все
+            виды работ предоставляем гарантию. Автозапчасти и&nbsp;масла&nbsp;— в&nbsp;наличии
+            и&nbsp;на&nbsp;заказ, доставка со&nbsp;склада от&nbsp;1&nbsp;часа.
+          </p>
+        </div>
+        <div class="about__stats">
+          <div class="stat"><span class="stat__num">11</span><span class="stat__label">часов работы<br>ежедневно</span></div>
+          <div class="stat"><span class="stat__num">100%</span><span class="stat__label">гарантия<br>на работы</span></div>
+          <div class="stat"><span class="stat__num">1ч</span><span class="stat__label">доставка<br>запчастей</span></div>
+          <div class="stat"><span class="stat__num">∞</span><span class="stat__label">марки<br>авто</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПРЕИМУЩЕСТВА -->
+    <section class="section advantages reveal" id="advantages">
+      <div class="container">
+        <span class="section__tag">Почему мы</span>
+        <h2 class="section__title">Наши преимущества</h2>
+        <div class="advantages__grid">
+          <article class="adv-card">
+            <div class="adv-card__icon">🛡️</div>
+            <h3>Гарантия на работы</h3>
+            <p>Отвечаем за результат — гарантия на все виды выполненных работ.</p>
+          </article>
+          <article class="adv-card">
+            <div class="adv-card__icon">⚙️</div>
+            <h3>Все марки авто</h3>
+            <p>Обслуживаем и ремонтируем автомобили всех марок и моделей.</p>
+          </article>
+          <article class="adv-card">
+            <div class="adv-card__icon">📦</div>
+            <h3>Запчасти со склада</h3>
+            <p>Масла и запчасти в наличии и на заказ — доставка от 1 часа.</p>
+          </article>
+          <article class="adv-card">
+            <div class="adv-card__icon">👍</div>
+            <h3>Индивидуальный подход</h3>
+            <p>К каждому клиенту относимся внимательно — комфорт прежде всего.</p>
+          </article>
+          <article class="adv-card">
+            <div class="adv-card__icon">🕘</div>
+            <h3>Без выходных</h3>
+            <p>Работаем ежедневно с 09:00 до 20:00, в том числе в выходные.</p>
+          </article>
+          <article class="adv-card">
+            <div class="adv-card__icon">💬</div>
+            <h3>Онлайн-запись</h3>
+            <p>Оставьте заявку за минуту — менеджер свяжется и согласует время.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- УСЛУГИ И ЦЕНЫ -->
+    <section class="section services reveal" id="services">
+      <div class="container">
+        <span class="section__tag">Прайс-лист</span>
+        <h2 class="section__title">Услуги и цены</h2>
+        <p class="section__lead">Цены указаны ориентировочно — точную стоимость менеджер сообщит после уточнения марки и модели.</p>
+        <div class="services__grid" id="servicesGrid"><!-- карточки услуг рендерятся из script.js --></div>
+      </div>
+    </section>
+
+    <!-- ОСТАВИТЬ ЗАЯВКУ -->
+    <section class="section booking reveal" id="booking">
+      <div class="container booking__inner">
+        <div class="booking__head">
+          <span class="section__tag">Онлайн-запись</span>
+          <h2 class="section__title">Оставить заявку</h2>
+          <p class="section__lead">Укажите марку, модель и что беспокоит — заявка сразу придёт менеджеру, и мы свяжемся с вами для согласования времени.</p>
+        </div>
+
+        <form class="form" id="bookingForm" novalidate>
+          <div class="form__row">
+            <div class="form__group">
+              <label for="name">Имя</label>
+              <input type="text" id="name" name="name" placeholder="Как к вам обращаться" required />
+            </div>
+            <div class="form__group">
+              <label for="phone">Телефон</label>
+              <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required />
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="form__group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" />
+            </div>
+            <div class="form__group">
+              <label for="service">Услуга</label>
+              <select id="service" name="service"></select>
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="form__group">
+              <label for="brand">Марка авто</label>
+              <select id="brand" name="brand">
+                <option value="" disabled selected>Выберите марку</option>
+              </select>
+              <input type="text" id="brandCustom" class="form__custom" placeholder="Введите марку вручную" hidden />
+            </div>
+            <div class="form__group">
+              <label for="model">Модель</label>
+              <select id="model" name="model" disabled>
+                <option value="" disabled selected>Сначала выберите марку</option>
+              </select>
+              <input type="text" id="modelCustom" class="form__custom" placeholder="Введите модель вручную" hidden />
+            </div>
+          </div>
+
+          <div class="form__group">
+            <label for="comment">Комментарий / что беспокоит</label>
+            <textarea id="comment" name="comment" rows="3" placeholder="Опишите симптомы или желаемые работы"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--block">Отправить заявку</button>
+
+          <p class="form__success" id="formSuccess" role="status" hidden>
+            Спасибо! Мы свяжемся с вами в ближайшее время.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- АДРЕС -->
+    <section class="section address reveal" id="address">
+      <div class="container address__grid">
+        <div class="address__info">
+          <span class="section__tag">Как нас найти</span>
+          <h2 class="section__title">Адрес и режим работы</h2>
+          <ul class="address__list">
+            <li>
+              <span class="address__ico">📍</span>
+              <div><strong>Адрес</strong><br>г.о. Саранск, р.п. Ялга, ул. Пионерская, 10В</div>
+            </li>
+            <li>
+              <span class="address__ico">🕘</span>
+              <div><strong>Режим работы</strong><br>Ежедневно с 09:00 до 20:00, без выходных</div>
+            </li>
+            <li>
+              <span class="address__ico">📞</span>
+              <div><strong>Телефон</strong><br><a href="tel:+79648530878">+7 (964) 853-08-78</a></div>
+            </li>
+          </ul>
+          <a href="#booking" class="btn btn--primary">Записаться онлайн</a>
+        </div>
+        <div class="address__map">
+          <iframe
+            title="Это-Авто на карте — ул. Пионерская, 10В, р.п. Ялга, Саранск"
+            src="https://yandex.ru/map-widget/v1/?ll=45.121164%2C54.124563&z=17&pt=45.121164,54.124563,pm2rdm"
+            width="100%" height="100%" frameborder="0" allowfullscreen="true" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- СВЯЗЬ -->
+    <section class="section contacts reveal" id="contacts">
+      <div class="container contacts__inner">
+        <h2 class="section__title">Остались вопросы? Позвоните нам</h2>
+        <a href="tel:+79648530878" class="contacts__phone">+7 (964) 853-08-78</a>
+        <p class="contacts__hint">Ежедневно с 09:00 до 20:00 · ответим на любой вопрос по ремонту</p>
+        <a href="tel:+79648530878" class="btn btn--primary">Позвонить сейчас</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ПОДВАЛ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__col">
+        <a href="#hero" class="logo logo--footer">Это<span class="logo__accent">-Авто</span></a>
+        <p>Ремонт и обслуживание автомобилей всех марок с гарантией.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Контакты</h4>
+        <p><a href="tel:+79648530878">+7 (964) 853-08-78</a></p>
+        <p>Ежедневно 09:00–20:00</p>
+      </div>
+      <div class="footer__col">
+        <h4>Адрес</h4>
+        <p>г.о. Саранск, р.п. Ялга,<br>ул. Пионерская, 10В</p>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <span>© <span id="year"></span> Это-Авто. Все права защищены.</span>
+      <span>Автосервис в Саранске · Ялга</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
